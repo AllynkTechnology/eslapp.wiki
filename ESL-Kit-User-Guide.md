@@ -17,7 +17,6 @@
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/app_permission.png)
 
 
-
 # 主畫面說明
  
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/cert_category.png) 
@@ -43,3 +42,16 @@
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_category.png) 
 
 > **示範產品數量會出現在此處。另外點入可以看到更多內容及操作**
+
+# 登入伺服器
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_category.png)
+> **點進登入子畫面**
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_settings.png)
+> **填入下列資訊**
+> 1. 後台位址:   **concentrator.symcreate.com**
+> 2. 後台連接埠: **8888**
+> 3. 套用認證: **啟用**
+
+
