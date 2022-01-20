@@ -24,6 +24,21 @@
 # 主畫面說明
  
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/cert_category.png) 
-**使用者帳號資料會出現在此處。若呈現紅色表示無合法使用者帳號**
+
+> **使用者帳號資料會出現在此處。若呈現紅色表示無合法使用者帳號**
+
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_category.png) 
-**伺服器登入情況會出現在此處。若呈現紅色表示離線。另外點入可以看到更多內容**
+
+> **伺服器登入情況會出現在此處。若呈現紅色表示離線。另外點入可以看到更多內容及操作**
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/network_category.png) 
+
+> **電子標籤網路數量會出現在此處。另外點入可以看到更多內容及操作**
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_category.png) 
+
+> **電子標籤設備數量會出現在此處。另外點入可以看到更多內容及操作**
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_category.png) 
+
+> **示範產品數量會出現在此處。另外點入可以看到更多內容及操作**
