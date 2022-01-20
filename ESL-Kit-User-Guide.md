@@ -22,5 +22,6 @@
 2. iOS平台: 請將你的Apple ID帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
 
 # 主畫面說明
-
-![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/main_view.png)
+ 
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/cert_category.png)   **使用者帳號資料會出現在此處。若呈現紅色表示無合法使用者帳號**
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_category.png)   **伺服器登入情況會出現在此處。若呈現紅色表示離線。另外點入可以看到更多內容**
