@@ -7,6 +7,11 @@
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/app_qrcode.png)
 
 
+
+
+
+
+
 # 首次啟動APP
 
 **請同意下列操作權限**
