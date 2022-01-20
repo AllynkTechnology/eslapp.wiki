@@ -16,16 +16,17 @@
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/app_permission.png)
 
-# 開通使用者帳號
 
-1. Android平台: 請將你的google帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
-2. iOS平台: 請將你的Apple ID帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
 
 # 主畫面說明
  
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/cert_category.png) 
 
 > **使用者帳號資料會出現在此處。若呈現紅色表示無合法使用者帳號**
+> 
+> **如何開通使用者帳號??**
+> 1. Android平台: 請將你的google帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
+> 2. iOS平台: 請將你的Apple ID帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_category.png) 
 
