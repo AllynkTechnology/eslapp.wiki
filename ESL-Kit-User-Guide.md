@@ -24,8 +24,8 @@
 > **使用者帳號資料會出現在此處。若呈現紅色表示無合法使用者帳號**
 > 
 > **如何開通使用者帳號??**
-> 1. Android平台: 請將你的google帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
-> 2. iOS平台: 請將你的Apple ID帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
+> * Android平台: 請將你的google帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
+> * iOS平台: 請將你的Apple ID帳號名稱寄到[contact@allynk.com](contact@allynk.com), 收到信件後我們將立即為你開通帳號
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_category.png) 
 
@@ -54,4 +54,16 @@
 > 2. 後台連接埠: **8888**
 > 3. 套用認證: **啟用**
 
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_button.png)
+> **按鍵說明**
+> * 儲存: 若上述後台有變動，請按下儲存, APP會將設定存下，並且進行登入動作  
+> * 登出: 登出目前的使用者
+> * 登入: 進行登入動作
+
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_signin.png)
+> **登入動作**
+> 當按下儲存或登入時，會開始進行使用者驗證的程序。
+> * Android平台: 透過點擊 _Sign in with Google_ 按鍵，來驗證使用者帳戶
+> * iOS平台: 透過點擊 _Apple Sign in_ 按鍵，來驗證使用者帳戶
 
