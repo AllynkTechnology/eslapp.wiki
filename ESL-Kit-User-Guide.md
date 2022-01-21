@@ -97,9 +97,14 @@
 
 > |  | 未與協調器綁定 | 已與協調器綁定 | 
 > | --- | --------- | ------------- |
-> | 離線 | A | B |
-> | 連線 | C | D |
+> | 離線 |![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_standby.png) | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_disconnected.png) |
+> | 連線 | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_joinnewpan.png) | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_connected.png) |
+
+**[Note]出貨時電子標籤已經預先與協調器綁定。開箱時會先看到 _Disconnected_ 畫面，待安裝完協調器後，會看到 _Get Connected_ 畫面**
 
 
+## 操作電子標籤
+
+**使用者檢查協調器燈號為藍燈長亮，電子標籤畫面為連線畫面(請參照 *認識電子標籤* )時，表示系統已經準備好可以進行操作了**
 
 
