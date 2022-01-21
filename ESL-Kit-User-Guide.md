@@ -67,3 +67,9 @@
 > * Android平台: 透過點擊 _Sign in with Google_ 按鍵，來驗證使用者帳戶
 > * iOS平台: 透過點擊 _Apple Sign in_ 按鍵，來驗證使用者帳戶
 
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/main_signin_ok.png)
+> **登入完成**
+> 登入完成後，回到上一頁主畫面可以看到兩種使用者資訊
+> * 認證 - 使用者帳戶: 目前是透過何種帳戶登入伺服器
+> * 登入 - 組織名稱: 目前使用者是隸屬於哪一個組織
+
