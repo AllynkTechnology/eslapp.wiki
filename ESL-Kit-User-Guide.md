@@ -78,7 +78,28 @@
 ## 認識協調器
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/coordinator_intro.png)
-> * 供電方式:      POE / 5v1A的USB電源供應器
-> * Sub-G MAC:    電子標籤系統所使用的無線網路地址
-> * Ethernet MAC: 電子標籤系統所使用的有線網路(乙太網路)地址
+> * 供電方式:            POE / 5v1A的USB電源供應器
+> * Sub-G MAC (SMAC):   電子標籤系統所使用的無線網路地址
+> * Ethernet MAC (EMAC):電子標籤系統所使用的有線網路(乙太網路)地址
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/coordinator_led.png)
+
+> | 燈號狀態 | 描述 |
+> | --------- | ------------- |
+> | 全熄滅 | 電源沒接或是供電異常 |
+> | 綠燈亮 | 供電正常，開機中 |
+> | 藍燈閃爍 | 開機完畢，與後台伺服器連接中|
+> | **_藍燈亮_** | **_與後台伺服器連線建立，可以開始操作_**|
+> | 紅燈亮 | 發生錯誤 |
+
+## 認識電子標籤
+
+
+> |  | 未與協調器綁定 | 已與協調器綁定 | 
+> | --- | --------- | ------------- |
+> | 離線 | A | B |
+> | 連線 | C | D |
+
+
+
 
