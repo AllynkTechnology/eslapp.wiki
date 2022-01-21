@@ -52,7 +52,7 @@
 > **填入下列資訊**
 > 1. 後台位址:   **concentrator.symcreate.com**
 > 2. 後台連接埠: **8888**
-> 3. 套用認證: **啟用**
+> 3. 套用認證:   **啟用**
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_button.png)
 > **按鍵說明**
@@ -71,14 +71,14 @@
 > **登入完成**
 > 登入完成後，回到上一頁主畫面可以看到兩種使用者資訊
 > * 認證 - 使用者帳戶: 目前是透過何種帳戶登入伺服器
-> * 登入 - 組織名稱: 目前使用者是隸屬於哪一個組織
+> * 登入 - 組織名稱:   目前使用者是隸屬於哪一個組織
 
 # 安裝電子標籤設備
 
 ## 認識協調器
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/coordinator_intro.png)
-> * 供電方式: POE / 5v1A的USB電源供應器
-> * Sub-G MAC: 電子標籤系統所使用的無線網路地址
+> * 供電方式:      POE / 5v1A的USB電源供應器
+> * Sub-G MAC:    電子標籤系統所使用的無線網路地址
 > * Ethernet MAC: 電子標籤系統所使用的有線網路(乙太網路)地址
 
