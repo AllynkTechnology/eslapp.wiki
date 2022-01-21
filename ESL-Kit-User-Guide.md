@@ -103,8 +103,13 @@
 **[Note]出貨時電子標籤已經預先與協調器綁定。開箱時會先看到 _Disconnected_ 畫面，待安裝完協調器後，會看到 _Get Connected_ 畫面**
 
 
-## 操作電子標籤
+# 操作電子標籤
 
-**使用者檢查協調器燈號為藍燈長亮，電子標籤畫面為連線畫面(請參照 *認識電子標籤* )時，表示系統已經準備好可以進行操作了**
+**使用者檢查協調器燈號為藍燈長亮，電子標籤畫面為連線畫面(請參照 *認識電子標籤*[sss](https://github.com/AllynkTechnology/eslapp/wiki/ESL-Kit-User-Guide/_edit#%E8%AA%8D%E8%AD%98%E9%9B%BB%E5%AD%90%E6%A8%99%E7%B1%A4))時，表示系統已經準備好可以進行操作了**
+
+## 進入標籤頁面
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_category.png)
+> **點進標籤子畫面**
 
 
