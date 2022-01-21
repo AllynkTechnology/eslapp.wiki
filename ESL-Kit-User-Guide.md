@@ -77,5 +77,8 @@
 
 ## 認識協調器
 
-
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/coordinator_intro.png)
+> * 供電方式: POE / 5v1A的USB電源供應器
+> * Sub-G MAC: 電子標籤系統所使用的無線網路地址
+> * Ethernet MAC: 電子標籤系統所使用的有線網路(乙太網路)地址
 
