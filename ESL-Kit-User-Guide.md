@@ -113,4 +113,69 @@
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_category.png)
 > **點進標籤子畫面**
 
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_main.png)
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/search_icon.png)可以搜尋特定的電子標籤
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/show_more.png)可以查看完整電子標籤的信息
+>     | 項目 | 說明 |
+>     | --------- | ------------- |
+>     | 網路編號 | 目前所隸屬的協調器SMAC末六碼 |
+>     | 韌體版本 | 韌體的版本編號 |
+>     | 綁定 | 是否與目前連結的協調器綁定 |
+>     | 產品 | 相關聯的產品編號 |
+>     | 解析度 | 電子標籤螢幕解析度 |
+>     | 產品組織編號 | 相關聯的產品所隸屬的組織 |
+>
+>
+>
+> * 標籤的圖示說明
+>     | 項目 | 說明 |
+>     | --------- | ------------- |
+>     | 前一次操作的結果 | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/status_icon_chinese.png) |
+>     | 綁定的狀態 | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/activate_icon_chinese.png) |
+>     | 電池電量 | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/battery_icon_chinese.png) |
+>     | 前一次操作的動作種類 | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/operation_icon_chinese.png) |
+
+
+
+## 搜尋標籤
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_main.png)
+> * 標籤頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/search_icon.png)會出現搜尋輸入框
+> * 預設採用文字搜尋，可以輸入電子標籤標號進行尋找
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/eye_icon.png)會出現圖示搜尋輸入框，轉換成圖示搜尋模式
+
+## 挑選標籤
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_main.png)
+> * 標籤頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/select_icon.png) 選擇欲操作的電子標籤
+> * 標籤頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/sublist_icon.png) 進入下一頁準備操作
+
+## 對標籤指定動作
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_sublist.png)
+> **點入等待操作的標籤頁面**
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_sublist_play.png) 可以對電子標籤執行所指定的動作
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_sublist_clean.png) 可以將指定的電子標籤移出此清單
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_sublist_action.png) 可以指定操作的內容
+> * 推送範例圖片
+>     |動作 | 步驟 | 說明 |
+>     | --------- | ------------- | ------------- |
+>     | **推送範例圖片** |  |  |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_image.png) | 選擇推送範例圖片 |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_image_refresh.png) | 首次操作請更新範例圖片(不須每次更新) |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_image_item.png) | 選擇其中一張圖片 |
+>     | **推送關聯產品圖片** |  |  |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_product.png) | 選擇推送關聯產品圖片<br>_請注意，此動作需要先建立對應的產品。請參照產品相關說明_ |
+>     | **綁定標籤** |  |  |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_activate.png) | 選擇綁定標籤 |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_activate_switch.png) | 選擇綁定或不綁定 |
+>     | **燈光控制** |  |  |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_led.png) | 選擇燈光控制 |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_led_control.png) | 選擇控制的內容，例如開關或閃爍 |
+>     | **即時查詢** |  |  |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_ping.png) | 選擇即時查詢 |
+>     | **調整擺放角度** |  |  |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_rotate.png) | 選擇調整擺放角度 |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_rotate_control.png) | 選擇擺放的角度 |
+>     | **操作確認及刪除** |  |  |
+>     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_button.png) | 確認- 操作確認<br>刪除- 清除目前操作<br>取消- 不做任何動作回到上一頁 |
+
+
 
