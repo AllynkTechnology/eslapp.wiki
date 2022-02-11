@@ -1,4 +1,4 @@
-# 安裝APP
+# 1. 安裝APP
 
 
 
@@ -9,7 +9,7 @@
 
 
 
-# 首次啟動APP
+# 2. 首次啟動APP
 
 **請同意下列操作權限**
 
@@ -17,7 +17,14 @@
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/app_permission.png)
 
 
-# 主畫面說明
+
+
+
+
+
+
+
+# 3. 主畫面說明
  
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/cert_category.png) 
 
@@ -43,7 +50,13 @@
 
 > **示範產品數量會出現在此處。另外點入可以看到更多內容及操作**
 
-# 登入伺服器
+
+
+
+
+
+
+# 4. 登入伺服器
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/login_category.png)
 > **點進登入子畫面**
@@ -73,9 +86,16 @@
 > * 認證 - 使用者帳戶: 目前是透過何種帳戶登入伺服器
 > * 登入 - 組織名稱:   目前使用者是隸屬於哪一個組織
 
-# 安裝電子標籤設備
 
-## 認識協調器
+
+
+
+
+
+
+# 5. 安裝電子標籤設備
+
+## 5-1. 認識協調器
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/coordinator_intro.png)
 > * 供電方式:            POE / 5v1A的USB電源供應器
@@ -92,7 +112,7 @@
 > | **_藍燈亮_** | **_與後台伺服器連線建立，可以開始操作_**|
 > | 紅燈亮 | 發生錯誤 |
 
-## 認識電子標籤
+## 5-2. 認識電子標籤
 
 
 > |  | 未與協調器綁定 | 已與協調器綁定 | 
@@ -103,12 +123,16 @@
 **[Note]出貨時電子標籤已經預先與協調器綁定。開箱時會先看到 _Disconnected_ 畫面，待安裝完協調器後，會看到 _Get Connected_ 畫面**
 
 
-# 操作電子標籤
+
+
+
+
+# 6. 操作電子標籤
 
 **使用者檢查協調器燈號為藍燈長亮，電子標籤畫面為連線畫面(請參照 [*認識電子標籤*](https://github.com/AllynkTechnology/eslapp/wiki/ESL-Kit-User-Guide#%E8%AA%8D%E8%AD%98%E9%9B%BB%E5%AD%90%E6%A8%99%E7%B1%A4))時，表示系統已經準備好可以進行操作了**
 
 
-## 進入標籤頁面
+## 6-1. 進入標籤頁面
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_category.png)
 > **點進標籤子畫面**
@@ -137,18 +161,18 @@
 
 
 
-## 搜尋標籤
+## 6-2. 搜尋標籤
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_main.png)
 > * 標籤頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/search_icon.png)會出現搜尋輸入框
 > * 預設採用文字搜尋，可以輸入電子標籤標號進行尋找
 > * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/eye_icon.png)會出現圖示搜尋輸入框，轉換成圖示搜尋模式
 
-## 挑選標籤
+## 6-3. 挑選標籤
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_main.png)
 > * 標籤頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/select_icon.png) 選擇欲操作的電子標籤
 > * 標籤頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/sublist_icon.png) 進入下一頁準備操作
 
-## 對標籤指定動作
+## 6-4. 對標籤指定動作
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_sublist.png)
 > **點入等待操作的標籤頁面**
 > * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_sublist_play.png) 可以對電子標籤執行所指定的動作
@@ -178,4 +202,29 @@
 >     | | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_action_button.png) | 確認- 操作確認<br>刪除- 清除目前操作<br>取消- 不做任何動作回到上一頁 |
 
 
+
+
+
+
+
+# 7. 建立範例產品
+
+## 7-1. 進入產品頁面
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_category.png)
+> **點進產品子畫面**
+
+## 7-2. 增加新產品
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_add.png)
+> **點進增加產品子畫面**
+>     | 欄位 | 說明 |
+>     | --------- | ------------- |
+>     | **產品編號** | aaa |
+>     | **品名** | aaa |
+>     | **描述** | aaa |
+>     | **價格** | aaa |
+>     | **特價** | aaa |
+>     | **二維碼** | aaa |
+>     | **版型** | aaa |
 
