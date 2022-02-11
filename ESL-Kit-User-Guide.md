@@ -214,17 +214,71 @@
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_category.png)
 > **點進產品子畫面**
 
-## 7-2. 增加新產品
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_list.png)
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/search_icon.png)可以搜尋特定的產品
+> * 點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/show_more.png)可以查看完整產品的信息
+>     | 項目 | 說明 |
+>     | --------- | ------------- |
+>     | 品名 | 產品名稱。 |
+>     | 描述 | 產品內容說明。 |
+>     | 產品版型 | 生成產品圖片所採用的版型。<br>_請注意，不同版型所產生出來的圖片會有所差異。_ |
+>     | 價格 | 產品原始價格。 |
+>     | 特價 | 產品特價。 |
+>     | 產品圖 | 產品的範例小圖，幫助客戶了解產品。 |
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_add.png)
-> **點進增加產品子畫面**
->     | 欄位 | 說明 |
->     | --------- | ------------- |
->     | **產品編號** | aaa |
->     | **品名** | aaa |
->     | **描述** | aaa |
->     | **價格** | aaa |
->     | **特價** | aaa |
->     | **二維碼** | aaa |
->     | **版型** | aaa |
+> **點進新增產品子畫面**
 
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_list_edit.png)
+> **點進編輯現有產品子畫面**
+
+## 7-2. 增加新產品或編輯現有產品
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action.png)
+
+> * 欄位說明
+>     | 欄位種類 | 說明 |
+>     | --------- | ------------- |
+>     | **產品編號** | 填入產品條碼號碼。<br>_請注意，每個產品都有唯一的產品編號，通常是13碼。_ |
+>     | **品名** | 產品品名 |
+>     | **描述** | 產品的描述 |
+>     | **價格** | 產品原始價格 |
+>     | **特價** | 產品促銷價格。<br>_請注意, 特價內容搭配促銷圖片版型時才會顯示。_ |
+>     | **二維碼** | 可以填入產品介紹的網頁連結，會在圖面上產生QR code |
+>     | **版型** | 下拉選單。版型是將上述資訊編排成圖片。<br>_請注意，第一次使用時請先按後台下載鈕以便取得後台版型。_ |
+>     | **選擇崁入的產品圖示** | 點選某一張圖片。此為示範的產品宣傳圖片。<br>_請注意，第一次使用時請先按後台下載鈕以便取得後台圖片。_ |
+
+> * 按鈕說明
+>     | 按鈕種類 | 說明 |
+>     | --------- | ------------- |
+>     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action_refresh.png) | 後台下載。可以更新可用的版型以及範例產品示意圖。 <br>_請注意，第一次使用或有需要更新時再按即可。_ |
+>     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action_rasterize.png) | 顯示圖片。當產品新增完畢後，可以按此按鍵預覽圖片。<br>_請注意，顯示圖片前請先完成產品新增操作。_ |
+>     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action_delete.png) | 刪除。當產品新增完畢後，可以按此按鍵移除產品。|
+>     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action_cancel.png) | 取消。終止目前操作並退回上一頁。 <br>_請注意，此動作會讓未完成的操作遺失_|
+>     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action_ok.png) | 確定。當產品新增完畢後，可以按此按鍵上傳產品。|
+
+## 7-3. 產品與電子標籤之間的關連
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/bottom_product.png)
+> **點下方索引按鈕，進入標籤子畫面**
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/bottom_esl.png)
+> **點標籤索引按鈕旁邊圖示，進入建立關聯子畫面**
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/binding_edit.png)
+
+> * 欄位說明
+>     | 欄位種類 | 說明 |
+>     | --------- | ------------- |
+>     | **移除與指定產品或標籤有關的關聯** | 勾選時指定刪除現有特定關聯。<br>_請注意，可以刪除所有符合產品編號或是符合標籤編號的關聯(任一種)。_ |
+>     | **產品編號** | 填入或掃描產品編號。<br>_請注意，按下旁邊圖示可以使用條碼掃描方式讀入產品條碼。_ |
+>     | **標籤編號** | 填入或掃描標籤編號。<br>_請注意，按下旁邊圖示可以使用條碼掃描方式讀入標籤條碼。_ |
+
+> * 按鈕說明
+>     | 按鈕種類 | 說明 |
+>     | --------- | ------------- |
+>     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/binding_list_delete.png) | 移除所勾選的操作。|
+>     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/binding_list_run.png) | 執行所勾選的操作。|
+
+> * 從產品查看已經建立的關聯
+> * 從標籤查看已經建立的關聯
