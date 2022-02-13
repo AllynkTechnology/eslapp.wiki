@@ -257,7 +257,7 @@
 >     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action_cancel.png) | 取消。終止目前操作並退回上一頁。 <br>_請注意，此動作會讓未完成的操作遺失_|
 >     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_action_ok.png) | 確定。當產品新增完畢後，可以按此按鍵上傳產品。|
 
-## 7-3. 產品與電子標籤之間的關連
+## 7-3. 產品與電子標籤之間的關聯
 
 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/bottom_product.png)
 > **點下方索引按鈕，進入標籤子畫面**
@@ -280,5 +280,37 @@
 >     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/binding_list_delete.png) | 移除所勾選的操作。|
 >     | ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/binding_list_run.png) | 執行所勾選的操作。|
 
-> * 從產品查看已經建立的關聯
-> * 從標籤查看已經建立的關聯
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/bottom_product.png)
+> **回到上一頁, 並點下方索引按鈕，回到產品子畫面**
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_list.png)
+> **由產品頁查看已經建立的關聯**
+> * 產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/select_icon.png) 選擇欲查看的產品
+> * 產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/sublist_icon.png) 進入下一頁準備操作
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_sublist.png)
+> * 等待操作產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_list_edit.png) 可以查看關聯的標籤
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_sublist_expanded.png)
+
+
+## 7-4. 傳送產品圖片給建立關聯的電子標籤
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_list.png)
+> * 產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/select_icon.png) 選擇欲進行傳送的產品
+> * 產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/sublist_icon.png) 進入下一頁準備操作
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_sublist.png)
+> * 在等待操作產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/esl_sublist_play.png) 進行傳送
+
+## 7-5. 批量刪除產品
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_list.png)
+> * 產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/select_icon.png) 選擇欲刪除的產品
+> * 產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/sublist_icon.png) 進入下一頁準備操作
+
+![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_sublist.png)
+> * 在等待操作產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/product_sublist_delete.png) 進入刪除模式
+> * 在等待操作產品頁面中點選 ![](https://github.com/AllynkTechnology/eslapp/blob/main/wiki_images/binding_list_delete.png) 開始執行批量刪除
+
+
